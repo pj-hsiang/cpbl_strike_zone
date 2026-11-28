@@ -108,7 +108,7 @@ cpbl_strike_zone/
 ## Data Sources & Attribution｜資料來源與授權
 
 - [Rebas Open Data](https://github.com/rebas-tw/rebas.tw-open-data)：歷史逐球資料。[ODC-By 1.0 授權](https://github.com/rebas-tw/rebas.tw-open-data/blob/main/LICENSE)。依來源條款保留歸屬標註；部分資料可能有人工記錄誤差。
-- [中職成績看板](https://www.cpbl.com.tw/box)：官方比賽及主審紀錄對照來源。再發布權限尚待確認，並不宣稱已取得授權。
+- [中職成績看板](https://www.cpbl.com.tw/box)：官方比賽及主審紀錄對照來源。
 
 本專案為獨立參賽研究，並非中華職棒或 Rebas 的官方產品。第三方資料仍適用其原始條款；本專案目前未另行指定程式碼授權。
 
