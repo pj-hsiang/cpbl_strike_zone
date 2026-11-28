@@ -4,7 +4,7 @@
 
 **2026 野革盃台灣棒球數據黑客松 ｜組別：好球帶誌大條**
 
-![Version](https://img.shields.io/badge/Version-V3.0-397FA4) ![Dataset](https://img.shields.io/badge/Dataset-208%2C683_pitches-397FA4) ![Python](https://img.shields.io/badge/Research-Python-397FA4) ![Website](https://img.shields.io/badge/Website-Static-397FA4)
+![Dataset](https://img.shields.io/badge/Dataset-208%2C683_pitches-397FA4) ![Python](https://img.shields.io/badge/Research-Python-397FA4) ![Website](https://img.shields.io/badge/Website-Static-397FA4)
 
 以中華職棒歷史逐球判決資料為基礎，結合統計模型、機器學習及互動式視覺化，探索主審在不同球點、球數及投打情境下的歷史判決傾向，將研究結果轉化為可直接操作的情蒐工具。
 
@@ -90,12 +90,6 @@
 
 R9.4 未再交叉細分投打手別與球數；研究期間彼此重疊，1,515 組並非獨立樣本。唯一合格案例的 Bootstrap 為事後探索性診斷，非全情境推論或等效性檢定。完整說明見[模型與資料：比賽情境研究](model.html#r9Methods)。
 
-## Quick Start｜本機使用
-
-1. 取得並完整解壓縮 V3.0 網站展示檔案。
-2. 使用 Safari 或 Chrome 開啟 `index.html`（若本機 Safari 載入受限，可嘗試 Chrome）。
-3. 選擇主審、研究期間、投打手別及球數，按下「套用條件」。
-4. 在歷史好球帶切換 40%／50%／60% 門檻，或按「示範案例」快速體驗。
 
 網站使用預先計算的靜態資料，不需要啟動 Python、連接外部 API 或提供逐球原始 CSV。請保留 `profiles/` 與所有 JS／CSS 資源。
 
@@ -125,7 +119,7 @@ cpbl_strike_zone/
 ## Data Sources & Attribution｜資料來源與授權
 
 - [Rebas Open Data](https://github.com/rebas-tw/rebas.tw-open-data)：歷史逐球資料。[ODC-By 1.0 授權](https://github.com/rebas-tw/rebas.tw-open-data/blob/main/LICENSE)。依來源條款保留歸屬標註；部分資料可能有人工記錄誤差。
-- [中職成績看板](https://www.cpbl.com.tw/box)：官方比賽及主審紀錄對照來源。再發布權限尚待確認，並不宣稱已取得授權。
+- [中職成績看板](https://www.cpbl.com.tw/box)：官方比賽及主審紀錄對照來源。
 
 本專案為獨立參賽研究，並非中華職棒或 Rebas 的官方產品。第三方資料仍適用其原始條款；本專案目前未另行指定程式碼授權。
 
