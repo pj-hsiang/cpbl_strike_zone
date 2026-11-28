@@ -1,8 +1,8 @@
+# 2026 野革盃台灣棒球數據黑客松 ｜組別：好球帶誌大條**
 # 中職主審歷史判決情蒐平台
 
 # CPBL Strike Zone Analytics & Scouting Dashboard
 
-# 2026 野革盃台灣棒球數據黑客松 ｜組別：好球帶誌大條**
 
 
 
