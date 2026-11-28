@@ -9,8 +9,6 @@
 
 **資料來源：** [Rebas Open Data](https://github.com/rebas-tw/rebas.tw-open-data) · [中職成績看板](https://www.cpbl.com.tw/box)
 
-<br>
-
 ## Project Overview｜專案概覽
 
 | 項目 | 內容 |
