@@ -4,7 +4,9 @@
 
 **2026 野革盃台灣棒球數據黑客松 ｜組別：好球帶誌大條**
 
-!(https://img.shields.io/badge/Dataset-208%2C683_pitches-397FA4) ![Python](https://img.shields.io/badge/Research-Python-397FA4) ![Website](https://img.shields.io/badge/Website-Static-397FA4)
+**Dataset:** 208,683 pitches  
+**Research:** Python  
+**Website:** Static
 
 以中華職棒歷史逐球判決資料為基礎，結合統計模型、機器學習及互動式視覺化，探索主審在不同球點、球數及投打情境下的歷史判決傾向，將研究結果轉化為可直接操作的情蒐工具。
 
