@@ -10,7 +10,6 @@
 
 **資料來源：** [Rebas Open Data](https://github.com/rebas-tw/rebas.tw-open-data) · [中職成績看板](https://www.cpbl.com.tw/box)
 
-**版本狀態：** V3.0（內部研究版本 R8.7）｜本機參賽展示版；公開部署待資料授權與揭露審查完成。
 
 ## Project Overview｜專案概覽
 
