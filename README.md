@@ -1,9 +1,7 @@
 # 2026 野革盃台灣棒球數據黑客松 | 組別：好球帶誌大條
 
-<br>
 
-## 中職主審歷史判決情蒐平台
-### CPBL Strike Zone Scouting Dashboard
+## 中職主審歷史判決情蒐平台 | CPBL Strike Zone Scouting Dashboard
 
 **研究樣本：** 208,683 球 ｜ **研究工具：** Python ｜ **網站架構：** 靜態網頁（Static）
 
